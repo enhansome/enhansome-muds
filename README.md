@@ -6,7 +6,7 @@
 
 > A curated list of [MUD](https://en.wikipedia.org/wiki/MUD) development resources, tools, and apps.
 
-*Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,585 | 🐛 102 | 📅 2026-09-02 list thing.*
+*Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,289 | 🐛 102 | 📅 2026-09-02 list thing.*
 
 If you want to add anything to this list, please [open an issue](https://opensource.guide/how-to-contribute/#opening-an-issue) or a [pull request](https://opensource.guide/how-to-contribute/#opening-a-pull-request).
 
@@ -28,7 +28,7 @@ List of clients you can use to connect to different MUDs, grouped by operating s
 
 ### Multiplatform
 
-* [Blightmud](https://github.com/LiquidityC/Blightmud) ⭐ 281 | 🐛 10 | 🌐 Rust | 📅 2026-11-26 \[Linux, MacOS], \[`TLS`, `GMCP`, `MSDP`, `MCCP2`]
+* [Blightmud](https://github.com/LiquidityC/Blightmud) ⭐ 283 | 🐛 10 | 🌐 Rust | 📅 2026-11-26 \[Linux, MacOS], \[`TLS`, `GMCP`, `MSDP`, `MCCP2`]
 * [TinyFugue Rebirth](https://github.com/ingwarsw/tinyfugue) ⭐ 92 | 🐛 20 | 🌐 C | 📅 2026-11-19 \[Linux, MacOS, Windows], \[`GMCP`, `ATCP`]
 * [Tortilla MUD client](https://github.com/tmud/tortilla) ⭐ 26 | 🐛 2 | 🌐 C++ | 📅 2022-04-16 (completely in russian) \[Windows XP and above, Linux and MacOS via Wine], \[`MCCP`, `MSDP`, `MTTS`]
 * [KBTin](https://github.com/kilobyte/kbtin) ⭐ 23 | 🐛 3 | 🌐 C++ | 📅 2026-08-05 (Tintin++ fork) \[Linux, MacOS, BSD], \[`MCCP`, `TLS`]
@@ -133,7 +133,7 @@ Main variations: PennMUSH, TinyMUSH, [TinyMUX](http://www.tinymux.org/) and [Rho
 
 Written by Stephen White in 1990. Later that year, he released [MOO](#moo).
 
-* [Fuzzball MUCK server](https://github.com/fuzzball-muck/fuzzball) ⭐ 56 | 🐛 66 | 🌐 C | 📅 2026-11-30 source code.
+* [Fuzzball MUCK server](https://github.com/fuzzball-muck/fuzzball) ⭐ 56 | 🐛 66 | 🌐 C | 📅 2026-12-01 source code.
 * [MUCK Manual](http://www.rdwarf.com/users/mink/muckman/) ([alt link](https://fuzzball-muck.github.io/muckman/)).
 
 #### [MOO](https://en.wikipedia.org/wiki/MOO)
@@ -179,9 +179,9 @@ Another group of people started working from the LPMud v3.0 in 1992, and renamed
 
 ##### FluffOS
 
-In parallel to the last versions of Mudos (the last one was v22.2b14, 2003), the Discworld developers forked it and renamed it as [FluffOS](http://fluffos.info/). [Still maintained](https://github.com/fluffos/fluffos) ⭐ 471 | 🐛 35 | 🌐 C++ | 📅 2026-11-27. It had versions 1.0 to 1.36, 2.0 to 2.27, and since 3.0 the maintainer is [Yucong Sun](https://github.com/thefallentree), and major versions has been released with the names FluffOS 2017, 2019 and 2023.
+In parallel to the last versions of Mudos (the last one was v22.2b14, 2003), the Discworld developers forked it and renamed it as [FluffOS](http://fluffos.info/). [Still maintained](https://github.com/fluffos/fluffos) ⭐ 471 | 🐛 35 | 🌐 C++ | 📅 2026-12-02. It had versions 1.0 to 1.36, 2.0 to 2.27, and since 3.0 the maintainer is [Yucong Sun](https://github.com/thefallentree), and major versions has been released with the names FluffOS 2017, 2019 and 2023.
 
-* [Official code repository](https://github.com/fluffos/fluffos) ⭐ 471 | 🐛 35 | 🌐 C++ | 📅 2026-11-27.
+* [Official code repository](https://github.com/fluffos/fluffos) ⭐ 471 | 🐛 35 | 🌐 C++ | 📅 2026-12-02.
 
 ##### LDMud
 
@@ -244,7 +244,7 @@ Some of the most influential mudlibs:
 
 Inspired by [AberMUD](#AberMUD) and [LPMud](#LPMud), created in 1990/91 at DIKU (*Datalogisk Institut Københavns Universitet* —the department of computer science at the University of Copenhagen—) in Copenhagen, Denmark.
 
-* [DikuMUD III source code](https://github.com/Seifert69/DikuMUD3) ⭐ 229 | 🐛 45 | 🌐 C++ | 📅 2026-11-30, using HTML, websockets and Discord integration, being worked on, LGPL license.
+* [DikuMUD III source code](https://github.com/Seifert69/DikuMUD3) ⭐ 229 | 🐛 41 | 🌐 C++ | 📅 2026-12-02, using HTML, websockets and Discord integration, being worked on, LGPL license.
 * [DikuMUD gamma source code](https://github.com/Seifert69/DikuMUD-Gamma) ⭐ 16 | 🐛 0 | 🌐 C | 📅 2026-11-18 (the original release), [DikuMUD alpha source code](https://github.com/Seifert69/DikuMUD) ⭐ 110 | 🐛 0 | 🌐 C | 📅 2026-11-18 (newer than gamma), and [DikuMUD2 source code](https://github.com/Seifert69/DikuMUD2) ⭐ 34 | 🐛 0 | 🌐 C | 📅 2026-11-18, all with LGPL license.
 * [Family tree](https://en.wikipedia.org/wiki/MUD_trees#DikuMUD_family_tree).
 * [DikuMUD.com](https://dikumud.com/).
@@ -258,9 +258,9 @@ DikuMUD spawned a large family of derivatives, mostly through two main branches:
 | Codebase  | Lineage                 | Notes                                                                                                                                                                                                                                                                                                                                                                                                                                         | Source                                                                                                                                                                                            |
 | :-------- | :---------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | CircleMUD | DikuMUD → CircleMUD     | Created by Jeremy Elson in 1993. Clean, well-documented rewrite focused on portability; the most widely used Diku codebase for learning \[1]. Elson's last release was 3.1 (2002); later revived by The Builder Academy (3.5, 2006) and continued as tbaMUD.                                                                                                                                                                                  | [circlemud.org](https://www.circlemud.org/)                                                                                                                                                       |
-| tbaMUD    | → CircleMUD → tbaMUD    | Community continuation of CircleMUD. Modernized with OLC, ASCII maps, and ongoing development \[2]. Active.                                                                                                                                                                                                                                                                                                                                   | [tbamud/tbamud](https://github.com/tbamud/tbamud) ⭐ 149 \| 🐛 18 \| 🌐 C \| 📅 2026-12-01                                                                                                         |
-| AwakeMUD  | → CircleMUD → AwakeMUD  | Shadowrun 3rd Edition themed derivative \[3]. Active.                                                                                                                                                                                                                                                                                                                                                                                         | [luciensadi/AwakeMUD](https://github.com/luciensadi/AwakeMUD) ⭐ 79 \| 🐛 24 \| 🌐 C++ \| 📅 2026-11-20, [web](https://www.awakemud.com/)                                                          |
-| EmpireMUD | → CircleMUD → EmpireMUD | Persistent world map with territory control mechanics \[4]. Active.                                                                                                                                                                                                                                                                                                                                                                           | [EmpireMUD/EmpireMUD-2.0-Beta](https://github.com/EmpireMUD/EmpireMUD-2.0-Beta) ⭐ 101 \| 🐛 12 \| 🌐 C \| 📅 2026-11-17                                                                           |
+| tbaMUD    | → CircleMUD → tbaMUD    | Community continuation of CircleMUD. Modernized with OLC, ASCII maps, and ongoing development \[2]. Active.                                                                                                                                                                                                                                                                                                                                   | [tbamud/tbamud](https://github.com/tbamud/tbamud) ⭐ 149 \| 🐛 16 \| 🌐 C \| 📅 2026-12-02                                                                                                         |
+| AwakeMUD  | → CircleMUD → AwakeMUD  | Shadowrun 3rd Edition themed derivative \[3]. Active.                                                                                                                                                                                                                                                                                                                                                                                         | [luciensadi/AwakeMUD](https://github.com/luciensadi/AwakeMUD) ⭐ 79 \| 🐛 25 \| 🌐 C++ \| 📅 2026-11-20, [web](https://www.awakemud.com/)                                                          |
+| EmpireMUD | → CircleMUD → EmpireMUD | Persistent world map with territory control mechanics \[4]. Active.                                                                                                                                                                                                                                                                                                                                                                           | [EmpireMUD/EmpireMUD-2.0-Beta](https://github.com/EmpireMUD/EmpireMUD-2.0-Beta) ⭐ 101 \| 🐛 12 \| 🌐 C \| 📅 2026-12-02                                                                           |
 | Merc      | DikuMUD → Merc          | Created by Furey, Hatchet, and Kahn in 1992. Major rewrite that became the ancestor of most other Diku derivatives \[5]. Abandoned.                                                                                                                                                                                                                                                                                                           | Archived at [DikuMUDOmnibus](https://github.com/DikuMUDOmnibus)                                                                                                                                   |
 | Envy      | → Merc → Envy           | By much of the former Merc team plus others (1994). Bundled OLC (EnvyOLC, ported from The Isles/NiMUD) \[5]. Abandoned.                                                                                                                                                                                                                                                                                                                       | Archived at [DikuMUDOmnibus](https://github.com/DikuMUDOmnibus)                                                                                                                                   |
 | ROM       | → Merc → ROM            | *Rivers of Mud*, by Russ Taylor (1993). Added a skills/spells system and an improved world format \[6]. Hugely influential; spawned countless downstream MUDs. Abandoned (last release 2.4b6, 1998).                                                                                                                                                                                                                                          | [avinson/rom24-quickmud](https://github.com/avinson/rom24-quickmud) ⭐ 65 \| 🐛 4 \| 🌐 C \| 📅 2018-05-18 (QuickMUD, cleaned-up ROM 2.4b6)                                                        |
@@ -271,9 +271,9 @@ DikuMUD spawned a large family of derivatives, mostly through two main branches:
 <details>
 <summary><strong>References</strong></summary>
 
-1. [tbamud/tbamud](https://github.com/tbamud/tbamud) ⭐ 149 | 🐛 18 | 🌐 C | 📅 2026-12-01 repo README.
-2. [EmpireMUD/EmpireMUD-2.0-Beta](https://github.com/EmpireMUD/EmpireMUD-2.0-Beta) ⭐ 101 | 🐛 12 | 🌐 C | 📅 2026-11-17 repo README.
-3. [luciensadi/AwakeMUD](https://github.com/luciensadi/AwakeMUD) ⭐ 79 | 🐛 24 | 🌐 C++ | 📅 2026-11-20 repo README.
+1. [tbamud/tbamud](https://github.com/tbamud/tbamud) ⭐ 149 | 🐛 16 | 🌐 C | 📅 2026-12-02 repo README.
+2. [EmpireMUD/EmpireMUD-2.0-Beta](https://github.com/EmpireMUD/EmpireMUD-2.0-Beta) ⭐ 101 | 🐛 12 | 🌐 C | 📅 2026-12-02 repo README.
+3. [luciensadi/AwakeMUD](https://github.com/luciensadi/AwakeMUD) ⭐ 79 | 🐛 25 | 🌐 C++ | 📅 2026-11-20 repo README.
 4. Official site [circlemud.org](https://www.circlemud.org/) (confirms Jeremy Elson and the DikuMUD Gamma 0.0 derivation); version history and the tbaMUD transition on the [CircleMUD](https://muds.fandom.com/wiki/CircleMUD) page at the Muds Wiki. The Wikipedia "CircleMUD" title now redirects to the [DikuMUD](https://en.wikipedia.org/wiki/DikuMUD) article.
 5. Lineage from the [DikuMUD](https://en.wikipedia.org/wiki/DikuMUD) article on Wikipedia ("Merc led to ROM ... and Envy"); authors and dates from the [Merc](https://muds.fandom.com/wiki/Merc) and [Envy](https://muds.fandom.com/wiki/Envy) pages at the Muds Wiki.
 6. [ROM](https://muds.fandom.com/wiki/ROM) on the Muds Wiki. The Wikipedia "ROM (MUD)" title redirects to the [DikuMUD](https://en.wikipedia.org/wiki/DikuMUD) article.
@@ -610,16 +610,16 @@ Most classic MUD codebases were released under custom, non-commercial licenses w
 
 ### Classic MUD licenses
 
-* **MudOS / FluffOS Copyright** (1991) — MudOS inherited Lars Pensjö's LPMud non-commercial copyright and layered its own notices on top (1991–1992 contributors; the entire package copyright 1995 by Tim Hollebeek). [FluffOS](#fluffos), forked from MudOS, carries the same chain unchanged: its [`Copyright` file](https://github.com/fluffos/fluffos/blob/master/Copyright) ⭐ 471 | 🐛 35 | 🌐 C++ | 📅 2026-11-27 restates that the source "may not be used in any way whatsoever for monetary gain" and that the LPMud and MudOS copyright restrictions still apply. Despite FluffOS being actively maintained, this remains a custom non-commercial license, not a recognized open source one.
+* **MudOS / FluffOS Copyright** (1991) — MudOS inherited Lars Pensjö's LPMud non-commercial copyright and layered its own notices on top (1991–1992 contributors; the entire package copyright 1995 by Tim Hollebeek). [FluffOS](#fluffos), forked from MudOS, carries the same chain unchanged: its [`Copyright` file](https://github.com/fluffos/fluffos/blob/master/Copyright) ⭐ 471 | 🐛 35 | 🌐 C++ | 📅 2026-12-02 restates that the source "may not be used in any way whatsoever for monetary gain" and that the LPMud and MudOS copyright restrictions still apply. Despite FluffOS being actively maintained, this remains a custom non-commercial license, not a recognized open source one.
 * **Merc License** (1991) — Built on top of DikuMUD's license. Requires compliance with the Diku license and preservation of copyright notices. Notably relaxed: the Merc authors do *not* require their names in the login sequence. [License text](https://github.com/alexmchale/merc-mud/blob/master/doc/license.txt) ⭐ 36 | 🐛 0 | 🌐 C | 📅 2009-07-22.
-* **ROM License** (\~1993) — Adds to both Diku and Merc licenses. Requires a ROM credit in the login message, an unaltered `help rom` entry, email notification to the author (Russ Taylor) before opening a ROM-based MUD, and reserves exclusive use of the name "Rivers of Mud". [License text](https://github.com/rszrama/szramarom/blob/master/doc/rom.license) ⭐ 7 | 🐛 0 | 🌐 C | 📅 2026-12-01.
+* **ROM License** (\~1993) — Adds to both Diku and Merc licenses. Requires a ROM credit in the login message, an unaltered `help rom` entry, email notification to the author (Russ Taylor) before opening a ROM-based MUD, and reserves exclusive use of the name "Rivers of Mud". [License text](https://github.com/rszrama/szramarom/blob/master/doc/rom.license) ⭐ 7 | 🐛 1 | 🌐 C | 📅 2026-12-02.
 * **DikuMUD License** (1990) — Requires creator names in the login sequence and `credits` command; prohibits any commercial use or charging for distribution; requires notifying the original authors before running a DikuMUD. As of February 2020, the original authors also made DikuMUD available under the LGPL, though derivative codebases are not automatically re-licensed. [Original license text](https://dikumud.com/dikumud-license/).
 * **CircleMUD License** (1993) — Prohibits commercial use, requires attribution, and mandates compliance with the underlying Diku license. [License text](https://www.circlemud.org/license.html).
 * **LPMud Copyright** (1990) — Lars Pensjö's original copyright states that the source code "may not be used in any way whatsoever for monetary gain". Not a formal license but a non-commercial copyright notice. The [Valhalla](https://mud.fandom.com/wiki/Valhalla) controversy (1992) involved charging players money; though Lars granted permission, the controversy arose over whether he had the right to do so given the number of authors who had contributed to LPMud (see [MUDline](./docs/mudline.md), entries for January 1992 and April 1995).
 
 ### Modern codebases with standard licenses
 
-Several modern or rewritten codebases use recognized open source licenses: [Evennia](https://github.com/evennia/evennia/blob/main/LICENSE.txt) ⭐ 2,124 | 🐛 134 | 🌐 Python | 📅 2026-11-14 (BSD 3-Clause), [CoffeeMUD](https://github.com/bozimmerman/CoffeeMud/blob/master/LICENSE) ⭐ 239 | 🐛 3 | 🌐 Java | 📅 2026-11-30 (Apache 2.0), [DGD](https://github.com/dworkin/dgd/blob/master/LICENSE) ⭐ 111 | 🐛 1 | 🌐 C++ | 📅 2026-11-22 (AGPL v3 since 2010), [DikuMUD gamma/alpha/II](https://github.com/Seifert69/DikuMUD-Gamma/blob/master/LICENSE) ⭐ 16 | 🐛 0 | 🌐 C | 📅 2026-11-18 (LGPL since 2020), and [DikuMUD III](https://github.com/Seifert69/DikuMUD3/blob/master/LICENSE) ⭐ 229 | 🐛 45 | 🌐 C++ | 📅 2026-11-30 (LGPL). Dead Souls has a split licensing model: the full version ([DS 2.x/3.x](https://github.com/quixadhal/deadsouls/blob/master/License.txt) ⭐ 19 | 🐛 2 | 🌐 C | 📅 2018-10-18) is copyrighted by Cratylus (free to use and modify, but not to fork/redistribute); a separate [Dead Souls II](http://dead-souls.net/files/deadsouls/dsIIr10.zip) release strips the documentation and places the `lib/` code in the **public domain** for unrestricted forking — see the [DS II FAQ](http://dead-souls.net/ds-II-faq.html) for details.
+Several modern or rewritten codebases use recognized open source licenses: [Evennia](https://github.com/evennia/evennia/blob/main/LICENSE.txt) ⭐ 2,124 | 🐛 134 | 🌐 Python | 📅 2026-11-14 (BSD 3-Clause), [CoffeeMUD](https://github.com/bozimmerman/CoffeeMud/blob/master/LICENSE) ⭐ 239 | 🐛 3 | 🌐 Java | 📅 2026-11-30 (Apache 2.0), [DGD](https://github.com/dworkin/dgd/blob/master/LICENSE) ⭐ 111 | 🐛 1 | 🌐 C++ | 📅 2026-11-22 (AGPL v3 since 2010), [DikuMUD gamma/alpha/II](https://github.com/Seifert69/DikuMUD-Gamma/blob/master/LICENSE) ⭐ 16 | 🐛 0 | 🌐 C | 📅 2026-11-18 (LGPL since 2020), and [DikuMUD III](https://github.com/Seifert69/DikuMUD3/blob/master/LICENSE) ⭐ 229 | 🐛 41 | 🌐 C++ | 📅 2026-12-02 (LGPL). Dead Souls has a split licensing model: the full version ([DS 2.x/3.x](https://github.com/quixadhal/deadsouls/blob/master/License.txt) ⭐ 19 | 🐛 2 | 🌐 C | 📅 2018-10-18) is copyrighted by Cratylus (free to use and modify, but not to fork/redistribute); a separate [Dead Souls II](http://dead-souls.net/files/deadsouls/dsIIr10.zip) release strips the documentation and places the `lib/` code in the **public domain** for unrestricted forking — see the [DS II FAQ](http://dead-souls.net/ds-II-faq.html) for details.
 
 ## People
 
@@ -647,7 +647,7 @@ This section includes some of the people already mentioned in the previous secti
 ### General Info
 
 * [MUDs Wiki](https://muds.fandom.com/wiki/Main_Page) in fandom.com.
-* [The MUD Coders Guild Awesome-Mud list](https://github.com/mudcoders/awesome-mud) ⭐ 147 | 🐛 0 | 📅 2026-04-07. Awesome list, in the same fashion as this one.
+* [The MUD Coders Guild Awesome-Mud list](https://github.com/mudcoders/awesome-mud) ⭐ 148 | 🐛 0 | 📅 2026-04-07. Awesome list, in the same fashion as this one.
 * [MUD historical society](https://github.com/mudhistoricalsociety) is a github organization with a lot of repositories of old codebases.
 * [Grim Wheel](https://www.grimwheel.com/) is the personal project of Stephen McIntyre, as a preservation attempt of several resources: articles, mailing lists, net books, the archive of the now-defunct online magazine *Imaginary Realities*, codebases, mud listings, etc.
 
@@ -701,4 +701,4 @@ This section includes some of the people already mentioned in the previous secti
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
